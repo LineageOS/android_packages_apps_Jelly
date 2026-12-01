@@ -92,7 +92,7 @@
     <string name="favorite_edit_url">URL</string>
     <string name="favorite_edit_positive">Düzəliş et</string>
     <string name="favorite_edit_delete">Sil</string>
-    <string name="favorite_edit_error">Yararlı bir URL daxil et</string>
+    <string name="favorite_edit_error">Keçərli bir URL daxil et</string>
     <string name="error_no_activity_found">Bu əməliyyatı heç bir tətbiq icra edə bilməz</string>
     <string name="auth_dialog_title">Kimlik doğrulama tələb olunur</string>
     <string name="auth_dialog_username">İstifadəçi adı:</string>
@@ -109,7 +109,7 @@
     <string name="ssl_cert_dialog_domain">Domen</string>
     <string name="ssl_cert_dialog_issued_to">Verildi</string>
     <string name="ssl_cert_dialog_issued_by">Verən</string>
-    <string name="ssl_cert_dialog_validity">Etibarlılıq Müddəti</string>
+    <string name="ssl_cert_dialog_validity">Keçərlilik Müddəti</string>
     <string name="ssl_cert_dialog_common_name">Ortaq Ad (CN)</string>
     <string name="ssl_cert_dialog_organization">Təşkilat (O)</string>
     <string name="ssl_cert_dialog_organizational_unit">Təşkilat Vahidi (UN)</string>
@@ -119,9 +119,9 @@
     <string name="ssl_error_untrusted">Bu sertifikat güvənli bir səlahiyyətlidən deyil.</string>
     <string name="ssl_error_mismatch">Saytın adı, sertifikatdakı adla uyuşmur.</string>
     <string name="ssl_error_expired">Bu sertifikatın müddəti bitib.</string>
-    <string name="ssl_error_not_yet_valid">Bu sertifikat hələ yararlı deyil.</string>
-    <string name="ssl_error_date_invalid">Bu sertifikat yararsız tarixə sahibdir.</string>
-    <string name="ssl_error_invalid">Bu sertifikat yararsızdır.</string>
+    <string name="ssl_error_not_yet_valid">Bu sertifikat hələ keçərli deyil.</string>
+    <string name="ssl_error_date_invalid">Bu sertifikat keçərsiz tarixə sahibdir.</string>
+    <string name="ssl_error_invalid">Bu sertifikat keçərsizdir.</string>
     <string name="ssl_error_unknown">Bilinməyən sertifikat xətası.</string>
     <string name="location_dialog_title">Yerləşmə təqdim edilsin?</string>
     <string name="location_dialog_message">%1$s coğrafi yerinizi istifadə etmək istəyir.</string>

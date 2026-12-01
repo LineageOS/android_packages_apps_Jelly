@@ -70,6 +70,8 @@
     <string name="pref_do_not_track_summary">Send ein «Ikkje spor»-førespurnad til nettstader du vitjar</string>
     <string name="pref_web_debugging_title">Nettfeilsøking</string>
     <string name="pref_web_debugging_summary">Gjer det mogleg å undersøkja nettsider via chrome://inspect over USB-feilsøking</string>
+    <string name="pref_fullscreen_shortcuts_title">Snarvegar i fullskjerm</string>
+    <string name="pref_fullscreen_shortcuts_summary">Tving snarvegar til å opna i fullskjermmodus</string>
     <string name="pref_suggestions_provider">Forslagsleverandør</string>
     <string name="pref_reach_mode_title">Einhandsmodus</string>
     <string name="pref_reach_mode_summary">Flytt element i grensesnittet for å gjera det lettare å bruka med éi hand</string>
