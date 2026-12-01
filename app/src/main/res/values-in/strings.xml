@@ -12,6 +12,7 @@
     <string name="url_bar_search_next">Berikutnya</string>
     <string name="url_bar_auto_complete_hint">Cari atau ketik URL</string>
     <string name="menu_go_back">Kembali</string>
+    <string name="menu_go_forward">Berikutnya</string>
     <string name="menu_refresh">Segarkan halaman</string>
     <string name="menu_new_tab">Tab baru</string>
     <string name="menu_incognito">Tab penyamaran</string>
